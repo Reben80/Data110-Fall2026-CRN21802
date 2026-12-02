@@ -201,21 +201,24 @@ This repository is the course hub for DATA 110. Weekly materials, labs, readings
 ---
 
 ### [Week 13 — Dec 2](week-13/)
-**Final project development**
-- Polish visuals
-- Annotate and document analysis
-- Rehearse the narrative
+**Maps**
+- Projections: the globe onto the page
+- Choropleths, and why Alaska can shout
+- Texas counties in Python
+
+**Resources / assignment:** Wilke Ch. 15; after-class worksheet
 
 📁 [Open week materials →](week-13/)
 
 ---
 
 ### [Week 14 — Dec 9](week-14/)
-**Final project workshop**
-- Peer feedback
-- Presentation preparation
+**Dashboards**
+- Several charts, one screen
+- Filters and a shared question
+- What to show a manager first
 
-**Final Project workshop**
+**Resources / assignment:** After-class worksheet
 
 📁 [Open week materials →](week-14/)
 
@@ -269,4 +272,4 @@ For the full College calendar, see the [Academic Year Calendar 2026–2027](http
 
 ---
 
-*Last updated: November 11, 2026*
+*Last updated: December 2, 2026*

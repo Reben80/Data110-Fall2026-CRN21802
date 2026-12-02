@@ -13,6 +13,7 @@ This is the last scheduled class meeting. Students present the Final Project and
 ## Resources / assignment
 
 - Submission checklist and rubric: [final-project/](../final-project/)
+- Maps were Week 13. Dashboards are Week 14. This week is presentations.
 - Exact file formats and the Blackboard / GitHub submission location will be posted with the assignment.
 
 ## Notes

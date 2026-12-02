@@ -4,23 +4,19 @@
 
 ## Topics
 
-- **Peer feedback** — What is clear, what is missing, and which chart is doing the real work.
-- **Presentation preparation** — Timing, slide order, and a recorded backup if required.
-- **Revision** — Tighten labels, drop unused plots, and make the takeaway obvious.
-
-## Milestone
-
-- **Final Project workshop**
+- **Dashboards** — Several charts that answer one question on one screen.
+- **A shared filter** — Changing one control should change the charts together.
+- **Audience** — What a manager sees first, and what can wait.
 
 ## Resources / assignment
 
-- Final Project details: [final-project/](../final-project/)
-- Presentations and wrap-up are in Week 15 (December 16).
+- After-class worksheet (to be posted here and on Blackboard)
+- Final Project overview: [final-project/](../final-project/). Presentations are in Week 15.
 
 ## Notes
 
-- This folder is for Week 14 materials, peer-review prompts, and rehearsal notes.
-- Add files here as the week is updated.
+- This folder is for Week 14 materials: notebooks, slides, and instructions.
+- Add the dashboard lecture here as the week is built.
 
 ---
 

@@ -2,7 +2,7 @@
 
 **DATA 110: Data Visualization and Communication**
 
-The Final Project is developed in **Week 13 (December 2)** and **Week 14 (December 9)**. Presentations and remaining submissions are due **Week 15 (December 16, 2026)**.
+Presentations and remaining submissions are due **Week 15 (December 16, 2026)**. Week 13 is maps. Week 14 is dashboards. Build the project alongside those two weeks.
 
 This is the capstone for DATA 110: a visual story supported by exploratory analysis, static charts, and interactive views. Treat it as a portfolio piece.
 

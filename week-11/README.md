@@ -34,7 +34,7 @@ Two lectures. Both are in Python, with pandas and matplotlib.
 ## Notes
 
 - Do each worksheet after class.
-- Final Project overview: [final-project/](../final-project/). Week 13 and Week 14 are for building it.
+- Final Project overview: [final-project/](../final-project/). Week 13 is maps, Week 14 is dashboards, and Week 15 is presentations. Build the project alongside those weeks.
 
 ---
 
