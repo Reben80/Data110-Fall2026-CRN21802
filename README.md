@@ -204,9 +204,10 @@ This repository is the course hub for DATA 110. Weekly materials, labs, readings
 **Maps**
 - Projections: the globe onto the page
 - Choropleths, and why Alaska can shout
-- Texas counties in Python
+- Texas counties in Python (walkthrough)
+- Maryland counties as the after-class assignment
 
-**Resources / assignment:** Wilke Ch. 15; after-class worksheet
+**Resources / assignment:** Wilke Ch. 15; Texas walkthrough; Maryland homework
 
 📁 [Open week materials →](week-13/)
 
