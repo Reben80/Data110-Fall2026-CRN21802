@@ -8,10 +8,12 @@ This is the last scheduled class meeting. Students present the Final Project and
 
 ## Milestone
 
-- **Final Project due**
+- **Dataset upload due Tuesday, December 15, by 8:00 p.m. Eastern.** Instructions: [dataset-upload.md](../final-project/dataset-upload.md).
+- **Final Project due Wednesday, December 16**
 
 ## Resources / assignment
 
+- Dataset checkpoint and the four class datasets: [final-project/dataset-upload.md](../final-project/dataset-upload.md)
 - Submission checklist and rubric: [final-project/](../final-project/)
 - Maps were Week 13. Dashboards are Week 14. This week is presentations.
 - Exact file formats and the Blackboard / GitHub submission location will be posted with the assignment.

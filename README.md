@@ -228,7 +228,9 @@ This repository is the course hub for DATA 110. Weekly materials, labs, readings
 ### [Week 15 — Dec 16](week-15/)
 **Final project presentations and wrap-up**
 
-**Final Project due**
+**Dataset upload due Tuesday, December 15, 8:00 p.m. Eastern.** [Upload instructions](final-project/dataset-upload.md). Four class datasets are in [dataset/](dataset/) for anyone who still needs a file.
+
+**Final Project due Wednesday, December 16**
 
 📁 [Open week materials →](week-15/)
 
@@ -273,4 +275,4 @@ For the full College calendar, see the [Academic Year Calendar 2026–2027](http
 
 ---
 
-*Last updated: December 2, 2026*
+*Last updated: December 14, 2026*

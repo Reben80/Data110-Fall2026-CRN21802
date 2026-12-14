@@ -2,6 +2,8 @@
 
 **DATA 110: Data Visualization and Communication**
 
+**Dataset checkpoint:** upload your data file by **Tuesday, December 15, 2026, 8:00 p.m. Eastern**. Instructions: [dataset-upload.md](dataset-upload.md). If you still need a dataset, use one of the four files on the [dataset page](../dataset/README.md).
+
 Presentations and remaining submissions are due **Week 15 (December 16, 2026)**. Week 13 is maps. Week 14 is dashboards. Build the project alongside those two weeks.
 
 This is the capstone for DATA 110: a visual story supported by exploratory analysis, static charts, and interactive views. Treat it as a portfolio piece.
