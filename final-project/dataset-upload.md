@@ -27,16 +27,14 @@ Your own dataset is the right choice when it can support a real story: enough ro
 
 If you do not have one, copy one of these into `data/raw/`. A link to the class repository is not a substitute for the file in your own repository.
 
-| Choice | Copy this file | Question to start from |
-|---|---|---|
-| U.S. counties | [US_census.csv](https://github.com/Reben80/Data110-Fall2026-CRN21802/blob/main/dataset/US_census.csv) | Where do income, education, and poverty rise and fall together? |
-| Housing and unemployment | [hpi_trends.csv](https://github.com/Reben80/Data110-Fall2026-CRN21802/blob/main/dataset/hpi_trends.csv) | Did housing prices and unemployment move together, and did every state share the 2008 break? |
-| Credit-card customers | [bank_churners.csv](https://github.com/Reben80/Data110-Fall2026-CRN21802/blob/main/dataset/bank_churners.csv) | Which customers leave, and what should a manager look at first? |
-| Everest climbers | [everest.csv](https://github.com/Reben80/Data110-Fall2026-CRN21802/blob/main/dataset/everest.csv) | Who reaches the summit, and how did that change over time? |
+| Dataset | File |
+|---|---|
+| U.S. counties | [US_census.csv](https://github.com/Reben80/Data110-Fall2026-CRN21802/blob/main/dataset/US_census.csv) |
+| Housing and unemployment | [hpi_trends.csv](https://github.com/Reben80/Data110-Fall2026-CRN21802/blob/main/dataset/hpi_trends.csv) |
+| Credit-card customers | [bank_churners.csv](https://github.com/Reben80/Data110-Fall2026-CRN21802/blob/main/dataset/bank_churners.csv) |
+| Everest climbers | [everest.csv](https://github.com/Reben80/Data110-Fall2026-CRN21802/blob/main/dataset/everest.csv) |
 
-Notes on each file, including row counts and what to watch for, are on the [dataset page](../dataset/README.md).
-
-To download a class file, open the link and choose **Download raw file**. Save the `.csv`, then commit it under `data/raw/`.
+Open the file, choose **Download raw file**, and commit the `.csv` under `data/raw/`. A short note on each one is on the [dataset page](../dataset/README.md).
 
 ## Done when
 
